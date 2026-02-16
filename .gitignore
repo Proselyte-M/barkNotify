@@ -1,0 +1,5 @@
+# Local secrets and test scripts (DO NOT COMMIT SENSITIVE INFO)
+.env
+.env.local
+scripts/test_local.ps1
+scripts/test_local.sh
